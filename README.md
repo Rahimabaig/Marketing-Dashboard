@@ -22,24 +22,13 @@ Noor Threads spent Rs 32.65M on Meta and Google ads from January to June 2026. W
 
 ### What the data shows
 
-**1. Most of the ad budget goes to the channel with the lowest return.**
-- Instagram Paid gets **57% of ad spend** (Rs 18.7M) but returns only **Rs 1.15** of net revenue per Rs 1 spent.
-- Google Search Paid gets 31% (Rs 10.0M) and returns **Rs 2.11**. Facebook Paid gets 12% (Rs 4.0M) and returns Rs 1.26.
-- GA4 revenue gives the same ranking (Google 3.11, Facebook 1.53, Instagram 1.31), so the result holds under both methods.
-- Instagram Paid brings 31% of all sessions but converts at only 1.02%, against 2.16% for Google Search Paid.
-- ROAS dropped for every channel during the Eid month (March), but Google stayed first.
-
-**2. Eid drives the peak.** March had 6,205 orders, 1.7 times February's 3,625, and sessions and spend peaked at the same time. Part of April's dip comes from GA4 recording nothing on 10–12 April, so it reflects missing data, not missing customers.
-
-**3. The biggest funnel leak is between product view and add to cart.** 61.7% of sessions view a product, but only **7.9%** of those viewers add to cart. After that the funnel holds up: 59.3% of carts reach checkout and 61.9% of checkouts end in a purchase. The leak is worst for paid social: 6.0% of Instagram Paid visitors add to cart, against 10.9% of Direct visitors.
-
-**4. Cash on delivery (COD) is the largest revenue leak.** COD makes up 62% of orders, and **22.1%** of COD orders are cancelled or returned, against **7.2%** of prepaid orders. COD accounts for about 83% of the 4,251 lost orders.
-
-**5. Direct and loyal channels convert better than paid social.** Direct converts best (3.07%), then Google Organic (2.52%) and WhatsApp (2.48%). Instagram and Facebook, paid and organic, all convert at about 1%. WhatsApp brings 3.1% of sessions but 8.3% of net revenue, and its true share is probably larger because GA4 counts many WhatsApp visits as Direct.
-
-**6. Lawn sells the most, and Bridal earns a lot from few orders.** Lawn brings Rs 40.7M (31% of net revenue), then Formal Wear (Rs 28.7M) and Bridal (Rs 24.2M). Bridal reaches Rs 24.2M from only 875 delivered orders. Every collection loses about 16–17% of its orders, so cancellations are not tied to any one collection.
-
-**7. City revenue follows city size.** Karachi brings Rs 66.2M (half of net revenue), then Lahore and Islamabad. Conversion is almost the same in all three (1.77–1.79%), so the bigger cities earn more because they are bigger, not because they convert better.
+1. **Budget is in the weakest channel:** Instagram Paid takes 57% of ad spend but returns Rs 1.15 per Rs 1, against Rs 2.11 for Google Search (same ranking in GA4).
+2. **Eid drives the peak:** March orders were 1.7 times February's (6,205 vs 3,625).
+3. **Biggest funnel leak is view to cart:** only 7.9% of product viewers add to cart.
+4. **COD is the largest revenue leak:** 22.1% of COD orders are cancelled or returned, against 7.2% of prepaid orders.
+5. **Direct and loyal channels convert best:** Direct converts at 3.07%, while Instagram and Facebook convert at about 1%.
+6. **Lawn leads sales:** Lawn brings Rs 40.7M (31% of net revenue), and Bridal earns Rs 24.2M from only 875 orders.
+7. **City revenue follows size:** Karachi brings half of revenue, but conversion is the same across the big cities (1.77–1.79%).
 
 ### Recommendations
 
