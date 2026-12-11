@@ -1,0 +1,27 @@
+file,issue,detail
+ga4_sessions.csv,tracking outage,194 rows missing for 2026-04-10 to 2026-04-12 (tag broken). Orders and ad spend continue.
+ga4_sessions.csv,duplicated week,465 rows for 2026-02-09 to 2026-02-15 appear twice (export appended twice).
+ga4_sessions.csv,date format,"date is text YYYYMMDD, not a real date."
+ga4_sessions.csv,inconsistent source labels,"Instagram/Facebook appear as ig, fb, l.instagram.com, m.facebook.com; 'google / CPC' vs 'google / cpc'."
+ga4_sessions.csv,WhatsApp traffic hidden,About 60% of WhatsApp visits are labelled (direct) / (none).
+ga4_sessions.csv,(not set) city,About 6% of rows have city '(not set)'.
+ga4_sessions.csv,undercounting vs store,GA4 captures about 88% of purchases and 95% of sessions. Revenue includes orders later cancelled or returned.
+ga4_pages.csv,same page split in two,Each collection appears with and without UTM parameters in pagePath. Must be merged.
+ga4_pages.csv,non-content pages mixed in,"Rows for /, /cart and /pages/size-guide are not collections. Same tracking outage 2026-04-10 to 2026-04-12."
+meta_ads.csv,date format,Dates are DD/MM/YYYY text.
+meta_ads.csv,numbers stored as text,"Amount spent has thousands commas, e.g. '45,210.50'."
+meta_ads.csv,campaign renamed,From 2026-03-01 campaign names change to 'IG | Prospecting | Lawn 2026' style.
+meta_ads.csv,missing days,IG retargeting has no rows 2026-04-01 to 2026-04-07 (paused).
+meta_ads.csv,totals row,Last row is a 'Total' row that must be removed.
+google_ads.csv,cost in micros and USD,"cost_micros / 1,000,000 = USD. Convert to PKR with fx_rates.csv."
+google_ads.csv,junk lines above header,First 2 lines are a report title and date range. Use skiprows=2.
+google_ads.csv,trailing space in campaign name,'Generic_Search_Lawn ' has a trailing space from 2026-03-10.
+google_ads.csv,conversions are not orders,Platform-reported conversions are estimates and will not match store orders.
+shop_orders.csv,mixed time zones,"About 15% of created_at values are UTC (Z), the rest are +05:00."
+shop_orders.csv,city spelling variants,"Karachi appears as karachi, KARACHI, Khi, 'Karachi ', etc."
+shop_orders.csv,price formats,"WhatsApp orders have text prices like 'Rs. 6,500'; others are '6500.00'."
+shop_orders.csv,test orders,12 orders with tag 'test' and total 1.00.
+shop_orders.csv,duplicate rows,80 order_ids appear twice (double export).
+shop_orders.csv,label variants,payment_method (cod / COD / Cash on Delivery) and order_status capitalisation vary.
+shop_orders.csv,utm_source mostly blank or different labels,About 30% of paid orders have blank utm_source; labels do not match GA4 labels.
+shop_orders.csv,cancelled and returned orders,Cancelled and returned orders are included. COD has far higher cancel and return rates than prepaid.

@@ -1,0 +1,544 @@
+date,platform,campaign,channel,spend_pkr,impressions,clicks,is_paused
+2026-01-01,Meta,FB Catalog Sales,Facebook Paid,20758.01,67397,742,False
+2026-01-01,Meta,IG Prospecting Lawn,Instagram Paid,73418.21,239856,2543,False
+2026-01-01,Meta,IG Retargeting,Instagram Paid,27203.17,105132,1237,False
+2026-01-02,Meta,FB Catalog Sales,Facebook Paid,20518.01,60167,667,False
+2026-01-02,Meta,IG Prospecting Lawn,Instagram Paid,71011.78,194392,2246,False
+2026-01-02,Meta,IG Retargeting,Instagram Paid,28149.39,102318,1136,False
+2026-01-03,Meta,FB Catalog Sales,Facebook Paid,21245.75,66678,765,False
+2026-01-03,Meta,IG Prospecting Lawn,Instagram Paid,84492.97,246077,2778,False
+2026-01-03,Meta,IG Retargeting,Instagram Paid,25434.38,95368,993,False
+2026-01-04,Meta,FB Catalog Sales,Facebook Paid,21504.82,72727,813,False
+2026-01-04,Meta,IG Prospecting Lawn,Instagram Paid,73471.56,211888,2305,False
+2026-01-04,Meta,IG Retargeting,Instagram Paid,26955.03,101353,1099,False
+2026-01-05,Meta,FB Catalog Sales,Facebook Paid,19581.53,67788,715,False
+2026-01-05,Meta,IG Prospecting Lawn,Instagram Paid,62931.95,195487,2133,False
+2026-01-05,Meta,IG Retargeting,Instagram Paid,25879.33,98390,1041,False
+2026-01-06,Meta,FB Catalog Sales,Facebook Paid,19205.69,62243,698,False
+2026-01-06,Meta,IG Prospecting Lawn,Instagram Paid,72900.04,227516,2483,False
+2026-01-06,Meta,IG Retargeting,Instagram Paid,25938.39,102004,1097,False
+2026-01-07,Meta,FB Catalog Sales,Facebook Paid,18412.76,64166,692,False
+2026-01-07,Meta,IG Prospecting Lawn,Instagram Paid,72794.62,216945,2438,False
+2026-01-07,Meta,IG Retargeting,Instagram Paid,24880.42,95463,1132,False
+2026-01-08,Meta,FB Catalog Sales,Facebook Paid,20285.28,62914,746,False
+2026-01-08,Meta,IG Prospecting Lawn,Instagram Paid,69137.16,216181,2419,False
+2026-01-08,Meta,IG Retargeting,Instagram Paid,26260.46,111181,1197,False
+2026-01-09,Meta,FB Catalog Sales,Facebook Paid,22539.18,73920,840,False
+2026-01-09,Meta,IG Prospecting Lawn,Instagram Paid,68066.56,202935,2208,False
+2026-01-09,Meta,IG Retargeting,Instagram Paid,28012.18,101784,1100,False
+2026-01-10,Meta,FB Catalog Sales,Facebook Paid,19489.81,70476,765,False
+2026-01-10,Meta,IG Prospecting Lawn,Instagram Paid,68101.01,207907,2195,False
+2026-01-10,Meta,IG Retargeting,Instagram Paid,29002.92,96133,1036,False
+2026-01-11,Meta,FB Catalog Sales,Facebook Paid,20881.96,61870,698,False
+2026-01-11,Meta,IG Prospecting Lawn,Instagram Paid,71829.75,206576,2480,False
+2026-01-11,Meta,IG Retargeting,Instagram Paid,25144.28,102012,1031,False
+2026-01-12,Meta,FB Catalog Sales,Facebook Paid,20535.29,64003,750,False
+2026-01-12,Meta,IG Prospecting Lawn,Instagram Paid,66207.71,195324,2108,False
+2026-01-12,Meta,IG Retargeting,Instagram Paid,24765.04,90834,1033,False
+2026-01-13,Meta,FB Catalog Sales,Facebook Paid,20219.88,65126,769,False
+2026-01-13,Meta,IG Prospecting Lawn,Instagram Paid,75485.21,221534,2488,False
+2026-01-13,Meta,IG Retargeting,Instagram Paid,26659.43,106406,1087,False
+2026-01-14,Meta,FB Catalog Sales,Facebook Paid,21688.98,72347,771,False
+2026-01-14,Meta,IG Prospecting Lawn,Instagram Paid,66242.15,190617,2139,False
+2026-01-14,Meta,IG Retargeting,Instagram Paid,24992.32,96973,1049,False
+2026-01-15,Meta,FB Catalog Sales,Facebook Paid,20645.74,62332,691,False
+2026-01-15,Meta,IG Prospecting Lawn,Instagram Paid,73846.79,240003,2636,False
+2026-01-15,Meta,IG Retargeting,Instagram Paid,24273.75,98140,1028,False
+2026-01-16,Meta,FB Catalog Sales,Facebook Paid,19985.63,66509,690,False
+2026-01-16,Meta,IG Prospecting Lawn,Instagram Paid,73513.07,212503,2137,False
+2026-01-16,Meta,IG Retargeting,Instagram Paid,24574.06,85942,1020,False
+2026-01-17,Meta,FB Catalog Sales,Facebook Paid,19356.48,64654,621,False
+2026-01-17,Meta,IG Prospecting Lawn,Instagram Paid,68704.6,187397,2260,False
+2026-01-17,Meta,IG Retargeting,Instagram Paid,23620.21,74254,873,False
+2026-01-18,Meta,FB Catalog Sales,Facebook Paid,20388.83,62488,707,False
+2026-01-18,Meta,IG Prospecting Lawn,Instagram Paid,75902.35,216932,2432,False
+2026-01-18,Meta,IG Retargeting,Instagram Paid,25692.04,101414,1129,False
+2026-01-19,Meta,FB Catalog Sales,Facebook Paid,19084.33,69449,721,False
+2026-01-19,Meta,IG Prospecting Lawn,Instagram Paid,66969.46,198755,2197,False
+2026-01-19,Meta,IG Retargeting,Instagram Paid,28139.75,100631,1086,False
+2026-01-20,Meta,FB Catalog Sales,Facebook Paid,20183.08,53171,671,False
+2026-01-20,Meta,IG Prospecting Lawn,Instagram Paid,68019.6,203897,2237,False
+2026-01-20,Meta,IG Retargeting,Instagram Paid,24561.74,92277,1028,False
+2026-01-21,Meta,FB Catalog Sales,Facebook Paid,19598.65,61467,657,False
+2026-01-21,Meta,IG Prospecting Lawn,Instagram Paid,77254.87,264496,2789,False
+2026-01-21,Meta,IG Retargeting,Instagram Paid,24507.21,88190,1024,False
+2026-01-22,Meta,FB Catalog Sales,Facebook Paid,19771.22,62912,667,False
+2026-01-22,Meta,IG Prospecting Lawn,Instagram Paid,68754.4,200395,2284,False
+2026-01-22,Meta,IG Retargeting,Instagram Paid,26484.38,110713,1172,False
+2026-01-23,Meta,FB Catalog Sales,Facebook Paid,19885.64,65966,686,False
+2026-01-23,Meta,IG Prospecting Lawn,Instagram Paid,79095.66,220119,2509,False
+2026-01-23,Meta,IG Retargeting,Instagram Paid,24324.68,84781,993,False
+2026-01-24,Meta,FB Catalog Sales,Facebook Paid,21772.47,74361,786,False
+2026-01-24,Meta,IG Prospecting Lawn,Instagram Paid,63542.44,200574,2143,False
+2026-01-24,Meta,IG Retargeting,Instagram Paid,23442.2,82677,893,False
+2026-01-25,Meta,FB Catalog Sales,Facebook Paid,19795.57,66483,724,False
+2026-01-25,Meta,IG Prospecting Lawn,Instagram Paid,71856.35,220307,2308,False
+2026-01-25,Meta,IG Retargeting,Instagram Paid,24255.04,97545,999,False
+2026-01-26,Meta,FB Catalog Sales,Facebook Paid,21571.46,71328,837,False
+2026-01-26,Meta,IG Prospecting Lawn,Instagram Paid,79776.15,219720,2686,False
+2026-01-26,Meta,IG Retargeting,Instagram Paid,27406.38,106754,1168,False
+2026-01-27,Meta,FB Catalog Sales,Facebook Paid,20912.16,68869,738,False
+2026-01-27,Meta,IG Prospecting Lawn,Instagram Paid,60297.58,177884,2004,False
+2026-01-27,Meta,IG Retargeting,Instagram Paid,25689.08,94649,1034,False
+2026-01-28,Meta,FB Catalog Sales,Facebook Paid,17715.66,60833,645,False
+2026-01-28,Meta,IG Prospecting Lawn,Instagram Paid,70950.01,221834,2343,False
+2026-01-28,Meta,IG Retargeting,Instagram Paid,22670.73,83751,995,False
+2026-01-29,Meta,FB Catalog Sales,Facebook Paid,21593.25,59153,699,False
+2026-01-29,Meta,IG Prospecting Lawn,Instagram Paid,72498.59,219106,2484,False
+2026-01-29,Meta,IG Retargeting,Instagram Paid,23462.59,89906,1007,False
+2026-01-30,Meta,FB Catalog Sales,Facebook Paid,21813.87,71618,739,False
+2026-01-30,Meta,IG Prospecting Lawn,Instagram Paid,72154.24,205479,2388,False
+2026-01-30,Meta,IG Retargeting,Instagram Paid,25690.3,91129,1012,False
+2026-01-31,Meta,FB Catalog Sales,Facebook Paid,22773.43,75786,820,False
+2026-01-31,Meta,IG Prospecting Lawn,Instagram Paid,74283.06,234576,2351,False
+2026-01-31,Meta,IG Retargeting,Instagram Paid,30072.38,110514,1206,False
+2026-02-01,Meta,FB Catalog Sales,Facebook Paid,20869.59,66978,730,False
+2026-02-01,Meta,IG Prospecting Lawn,Instagram Paid,72811.78,237320,2380,False
+2026-02-01,Meta,IG Retargeting,Instagram Paid,28514.57,111542,1206,False
+2026-02-02,Meta,FB Catalog Sales,Facebook Paid,19636.69,58838,676,False
+2026-02-02,Meta,IG Prospecting Lawn,Instagram Paid,73065.52,204476,2239,False
+2026-02-02,Meta,IG Retargeting,Instagram Paid,26647.47,98877,1097,False
+2026-02-03,Meta,FB Catalog Sales,Facebook Paid,21706.69,66590,792,False
+2026-02-03,Meta,IG Prospecting Lawn,Instagram Paid,76148.03,245983,2752,False
+2026-02-03,Meta,IG Retargeting,Instagram Paid,22674.45,97691,1006,False
+2026-02-04,Meta,FB Catalog Sales,Facebook Paid,20802.36,73047,769,False
+2026-02-04,Meta,IG Prospecting Lawn,Instagram Paid,63445.1,196061,2146,False
+2026-02-04,Meta,IG Retargeting,Instagram Paid,24871.29,92105,996,False
+2026-02-05,Meta,FB Catalog Sales,Facebook Paid,18871.21,64052,689,False
+2026-02-05,Meta,IG Prospecting Lawn,Instagram Paid,68143.37,193719,2117,False
+2026-02-05,Meta,IG Retargeting,Instagram Paid,25388.1,87568,981,False
+2026-02-06,Meta,FB Catalog Sales,Facebook Paid,20973.96,72850,774,False
+2026-02-06,Meta,IG Prospecting Lawn,Instagram Paid,65185.29,204869,2226,False
+2026-02-06,Meta,IG Retargeting,Instagram Paid,25622.84,95777,1062,False
+2026-02-07,Meta,FB Catalog Sales,Facebook Paid,21137.41,64610,739,False
+2026-02-07,Meta,IG Prospecting Lawn,Instagram Paid,71189.95,208817,2422,False
+2026-02-07,Meta,IG Retargeting,Instagram Paid,23968.15,92943,1026,False
+2026-02-08,Meta,FB Catalog Sales,Facebook Paid,22384.24,66333,739,False
+2026-02-08,Meta,IG Prospecting Lawn,Instagram Paid,66228.06,200317,2175,False
+2026-02-08,Meta,IG Retargeting,Instagram Paid,24505.26,83706,993,False
+2026-02-09,Meta,FB Catalog Sales,Facebook Paid,20302.95,55378,664,False
+2026-02-09,Meta,IG Prospecting Lawn,Instagram Paid,78404.51,241796,2776,False
+2026-02-09,Meta,IG Retargeting,Instagram Paid,25358.3,83389,977,False
+2026-02-10,Meta,FB Catalog Sales,Facebook Paid,20922.13,60770,730,False
+2026-02-10,Meta,IG Prospecting Lawn,Instagram Paid,72187.56,239530,2477,False
+2026-02-10,Meta,IG Retargeting,Instagram Paid,24066.23,96636,1035,False
+2026-02-11,Meta,FB Catalog Sales,Facebook Paid,20048.31,62193,706,False
+2026-02-11,Meta,IG Prospecting Lawn,Instagram Paid,64644.47,191375,2080,False
+2026-02-11,Meta,IG Retargeting,Instagram Paid,24090.79,83127,935,False
+2026-02-12,Meta,FB Catalog Sales,Facebook Paid,19786.78,69970,748,False
+2026-02-12,Meta,IG Prospecting Lawn,Instagram Paid,76822.95,202181,2270,False
+2026-02-12,Meta,IG Retargeting,Instagram Paid,22111.15,83783,935,False
+2026-02-13,Meta,FB Catalog Sales,Facebook Paid,20528.19,57032,664,False
+2026-02-13,Meta,IG Prospecting Lawn,Instagram Paid,71988.82,189751,2285,False
+2026-02-13,Meta,IG Retargeting,Instagram Paid,26187.0,108444,1092,False
+2026-02-14,Meta,FB Catalog Sales,Facebook Paid,18744.85,56749,641,False
+2026-02-14,Meta,IG Prospecting Lawn,Instagram Paid,65274.37,185506,2137,False
+2026-02-14,Meta,IG Retargeting,Instagram Paid,25413.33,86731,1043,False
+2026-02-15,Meta,FB Catalog Sales,Facebook Paid,21553.28,62863,710,False
+2026-02-15,Meta,IG Prospecting Lawn,Instagram Paid,74233.57,201324,2169,False
+2026-02-15,Meta,IG Retargeting,Instagram Paid,26571.74,103610,1095,False
+2026-02-16,Meta,FB Catalog Sales,Facebook Paid,17275.62,56126,647,False
+2026-02-16,Meta,IG Prospecting Lawn,Instagram Paid,71567.87,229615,2411,False
+2026-02-16,Meta,IG Retargeting,Instagram Paid,21697.75,82198,941,False
+2026-02-17,Meta,FB Catalog Sales,Facebook Paid,20945.49,71411,786,False
+2026-02-17,Meta,IG Prospecting Lawn,Instagram Paid,66228.23,215584,2307,False
+2026-02-17,Meta,IG Retargeting,Instagram Paid,24790.19,90665,998,False
+2026-02-18,Meta,FB Catalog Sales,Facebook Paid,21105.37,61037,712,False
+2026-02-18,Meta,IG Prospecting Lawn,Instagram Paid,72218.04,180092,2236,False
+2026-02-18,Meta,IG Retargeting,Instagram Paid,23612.32,98721,1012,False
+2026-02-19,Meta,FB Catalog Sales,Facebook Paid,22295.98,67778,822,False
+2026-02-19,Meta,IG Prospecting Lawn,Instagram Paid,73535.84,218662,2312,False
+2026-02-19,Meta,IG Retargeting,Instagram Paid,23487.43,103099,1080,False
+2026-02-20,Meta,FB Catalog Sales,Facebook Paid,20518.08,63138,673,False
+2026-02-20,Meta,IG Prospecting Lawn,Instagram Paid,76065.29,212976,2468,False
+2026-02-20,Meta,IG Retargeting,Instagram Paid,30484.64,107409,1118,False
+2026-02-21,Meta,FB Catalog Sales,Facebook Paid,23612.55,77250,796,False
+2026-02-21,Meta,IG Prospecting Lawn,Instagram Paid,68234.89,191344,2165,False
+2026-02-21,Meta,IG Retargeting,Instagram Paid,25194.48,91360,925,False
+2026-02-22,Meta,FB Catalog Sales,Facebook Paid,22036.48,65093,757,False
+2026-02-22,Meta,IG Prospecting Lawn,Instagram Paid,76687.32,242250,2445,False
+2026-02-22,Meta,IG Retargeting,Instagram Paid,28946.71,105661,1148,False
+2026-02-23,Meta,FB Catalog Sales,Facebook Paid,19903.71,62712,677,False
+2026-02-23,Meta,IG Prospecting Lawn,Instagram Paid,73959.15,217771,2275,False
+2026-02-23,Meta,IG Retargeting,Instagram Paid,28247.7,99083,1138,False
+2026-02-24,Meta,FB Catalog Sales,Facebook Paid,20973.76,65703,713,False
+2026-02-24,Meta,IG Prospecting Lawn,Instagram Paid,74310.42,226279,2458,False
+2026-02-24,Meta,IG Retargeting,Instagram Paid,26052.84,99710,1080,False
+2026-02-25,Meta,FB Catalog Sales,Facebook Paid,23778.62,76875,862,False
+2026-02-25,Meta,IG Prospecting Lawn,Instagram Paid,76228.92,219700,2431,False
+2026-02-25,Meta,IG Retargeting,Instagram Paid,29157.04,124507,1343,False
+2026-02-26,Meta,FB Catalog Sales,Facebook Paid,26245.82,74978,855,False
+2026-02-26,Meta,IG Prospecting Lawn,Instagram Paid,85964.26,269053,2721,False
+2026-02-26,Meta,IG Retargeting,Instagram Paid,27397.97,99883,1079,False
+2026-02-27,Meta,FB Catalog Sales,Facebook Paid,21378.79,64360,705,False
+2026-02-27,Meta,IG Prospecting Lawn,Instagram Paid,81983.21,229873,2476,False
+2026-02-27,Meta,IG Retargeting,Instagram Paid,25855.19,82987,960,False
+2026-02-28,Meta,FB Catalog Sales,Facebook Paid,24834.3,72260,799,False
+2026-02-28,Meta,IG Prospecting Lawn,Instagram Paid,88439.77,260749,2768,False
+2026-02-28,Meta,IG Retargeting,Instagram Paid,31183.28,104886,1279,False
+2026-03-01,Meta,FB Catalog Sales,Facebook Paid,24582.04,71865,789,False
+2026-03-01,Meta,IG Prospecting Lawn,Instagram Paid,90559.04,222460,2501,False
+2026-03-01,Meta,IG Retargeting,Instagram Paid,27019.46,94353,1083,False
+2026-03-02,Meta,FB Catalog Sales,Facebook Paid,24454.28,75992,833,False
+2026-03-02,Meta,IG Prospecting Lawn,Instagram Paid,88792.18,237238,2629,False
+2026-03-02,Meta,IG Retargeting,Instagram Paid,33939.92,130657,1303,False
+2026-03-03,Meta,FB Catalog Sales,Facebook Paid,24106.84,66498,753,False
+2026-03-03,Meta,IG Prospecting Lawn,Instagram Paid,95185.33,243180,2606,False
+2026-03-03,Meta,IG Retargeting,Instagram Paid,34387.5,124533,1392,False
+2026-03-04,Meta,FB Catalog Sales,Facebook Paid,23291.2,70625,742,False
+2026-03-04,Meta,IG Prospecting Lawn,Instagram Paid,87597.41,244074,2537,False
+2026-03-04,Meta,IG Retargeting,Instagram Paid,34364.69,117173,1252,False
+2026-03-05,Meta,FB Catalog Sales,Facebook Paid,26378.99,68928,805,False
+2026-03-05,Meta,IG Prospecting Lawn,Instagram Paid,87971.48,195910,2525,False
+2026-03-05,Meta,IG Retargeting,Instagram Paid,32841.06,121705,1465,False
+2026-03-06,Meta,FB Catalog Sales,Facebook Paid,27425.96,80844,850,False
+2026-03-06,Meta,IG Prospecting Lawn,Instagram Paid,106944.78,255604,2960,False
+2026-03-06,Meta,IG Retargeting,Instagram Paid,34587.67,102155,1206,False
+2026-03-07,Meta,FB Catalog Sales,Facebook Paid,25999.56,71160,755,False
+2026-03-07,Meta,IG Prospecting Lawn,Instagram Paid,93939.14,217244,2440,False
+2026-03-07,Meta,IG Retargeting,Instagram Paid,32743.96,102037,1097,False
+2026-03-08,Meta,FB Catalog Sales,Facebook Paid,30742.26,80797,883,False
+2026-03-08,Meta,IG Prospecting Lawn,Instagram Paid,108238.14,269457,2720,False
+2026-03-08,Meta,IG Retargeting,Instagram Paid,39635.72,124336,1344,False
+2026-03-09,Meta,FB Catalog Sales,Facebook Paid,30844.23,77882,934,False
+2026-03-09,Meta,IG Prospecting Lawn,Instagram Paid,101384.78,241121,2703,False
+2026-03-09,Meta,IG Retargeting,Instagram Paid,37094.63,106876,1253,False
+2026-03-10,Meta,FB Catalog Sales,Facebook Paid,25189.2,66620,733,False
+2026-03-10,Meta,IG Prospecting Lawn,Instagram Paid,103499.02,257256,2773,False
+2026-03-10,Meta,IG Retargeting,Instagram Paid,37564.39,127452,1428,False
+2026-03-11,Meta,FB Catalog Sales,Facebook Paid,31222.07,79493,870,False
+2026-03-11,Meta,IG Prospecting Lawn,Instagram Paid,103235.67,234190,2650,False
+2026-03-11,Meta,IG Retargeting,Instagram Paid,38655.43,108903,1258,False
+2026-03-12,Meta,FB Catalog Sales,Facebook Paid,30192.5,77364,846,False
+2026-03-12,Meta,IG Prospecting Lawn,Instagram Paid,96929.04,239030,2615,False
+2026-03-12,Meta,IG Retargeting,Instagram Paid,42891.84,150011,1537,False
+2026-03-13,Meta,FB Catalog Sales,Facebook Paid,30035.57,69529,831,False
+2026-03-13,Meta,IG Prospecting Lawn,Instagram Paid,112251.52,281721,3030,False
+2026-03-13,Meta,IG Retargeting,Instagram Paid,43723.99,126109,1401,False
+2026-03-14,Meta,FB Catalog Sales,Facebook Paid,29687.87,82237,876,False
+2026-03-14,Meta,IG Prospecting Lawn,Instagram Paid,115080.96,273982,2950,False
+2026-03-14,Meta,IG Retargeting,Instagram Paid,40658.39,114433,1285,False
+2026-03-15,Meta,FB Catalog Sales,Facebook Paid,33676.76,83011,890,False
+2026-03-15,Meta,IG Prospecting Lawn,Instagram Paid,122044.3,267640,2873,False
+2026-03-15,Meta,IG Retargeting,Instagram Paid,42971.84,123322,1284,False
+2026-03-16,Meta,FB Catalog Sales,Facebook Paid,32504.38,86681,937,False
+2026-03-16,Meta,IG Prospecting Lawn,Instagram Paid,116026.01,266352,3109,False
+2026-03-16,Meta,IG Retargeting,Instagram Paid,37493.96,112442,1232,False
+2026-03-17,Meta,FB Catalog Sales,Facebook Paid,29762.18,85138,876,False
+2026-03-17,Meta,IG Prospecting Lawn,Instagram Paid,104122.65,229591,2538,False
+2026-03-17,Meta,IG Retargeting,Instagram Paid,37246.21,119845,1380,False
+2026-03-18,Meta,FB Catalog Sales,Facebook Paid,30772.85,85700,897,False
+2026-03-18,Meta,IG Prospecting Lawn,Instagram Paid,115532.93,285520,3490,False
+2026-03-18,Meta,IG Retargeting,Instagram Paid,36185.32,113513,1207,False
+2026-03-19,Meta,FB Catalog Sales,Facebook Paid,28855.43,70860,843,False
+2026-03-19,Meta,IG Prospecting Lawn,Instagram Paid,103929.5,273194,2799,False
+2026-03-19,Meta,IG Retargeting,Instagram Paid,31450.71,97399,1139,False
+2026-03-20,Meta,FB Catalog Sales,Facebook Paid,27915.15,74336,803,False
+2026-03-20,Meta,IG Prospecting Lawn,Instagram Paid,95324.28,257757,2852,False
+2026-03-20,Meta,IG Retargeting,Instagram Paid,34376.44,97686,1168,False
+2026-03-21,Meta,FB Catalog Sales,Facebook Paid,30381.07,85169,903,False
+2026-03-21,Meta,IG Prospecting Lawn,Instagram Paid,91991.42,237071,2561,False
+2026-03-21,Meta,IG Retargeting,Instagram Paid,37128.58,125373,1281,False
+2026-03-22,Meta,FB Catalog Sales,Facebook Paid,26794.61,84467,834,False
+2026-03-22,Meta,IG Prospecting Lawn,Instagram Paid,90194.29,238359,2568,False
+2026-03-22,Meta,IG Retargeting,Instagram Paid,34773.72,109629,1248,False
+2026-03-23,Meta,FB Catalog Sales,Facebook Paid,27877.66,80296,850,False
+2026-03-23,Meta,IG Prospecting Lawn,Instagram Paid,83071.95,214132,2654,False
+2026-03-23,Meta,IG Retargeting,Instagram Paid,30023.0,92793,1023,False
+2026-03-24,Meta,FB Catalog Sales,Facebook Paid,25285.0,72725,776,False
+2026-03-24,Meta,IG Prospecting Lawn,Instagram Paid,85443.17,228099,2667,False
+2026-03-24,Meta,IG Retargeting,Instagram Paid,31719.7,100315,1149,False
+2026-03-25,Meta,FB Catalog Sales,Facebook Paid,26861.43,82592,895,False
+2026-03-25,Meta,IG Prospecting Lawn,Instagram Paid,86524.15,218224,2639,False
+2026-03-25,Meta,IG Retargeting,Instagram Paid,30459.14,117512,1233,False
+2026-03-26,Meta,FB Catalog Sales,Facebook Paid,22812.31,67207,716,False
+2026-03-26,Meta,IG Prospecting Lawn,Instagram Paid,89100.06,253803,2685,False
+2026-03-26,Meta,IG Retargeting,Instagram Paid,29215.91,100145,1108,False
+2026-03-27,Meta,FB Catalog Sales,Facebook Paid,21378.39,71934,761,False
+2026-03-27,Meta,IG Prospecting Lawn,Instagram Paid,86149.01,261013,2656,False
+2026-03-27,Meta,IG Retargeting,Instagram Paid,31394.92,114252,1186,False
+2026-03-28,Meta,FB Catalog Sales,Facebook Paid,22623.67,63636,743,False
+2026-03-28,Meta,IG Prospecting Lawn,Instagram Paid,88340.58,238562,2677,False
+2026-03-28,Meta,IG Retargeting,Instagram Paid,27242.22,94373,996,False
+2026-03-29,Meta,FB Catalog Sales,Facebook Paid,25571.34,78926,851,False
+2026-03-29,Meta,IG Prospecting Lawn,Instagram Paid,72670.24,221690,2297,False
+2026-03-29,Meta,IG Retargeting,Instagram Paid,25409.76,82979,970,False
+2026-03-30,Meta,FB Catalog Sales,Facebook Paid,23209.88,75981,841,False
+2026-03-30,Meta,IG Prospecting Lawn,Instagram Paid,76188.71,221662,2441,False
+2026-03-30,Meta,IG Retargeting,Instagram Paid,25837.65,94734,994,False
+2026-03-31,Meta,FB Catalog Sales,Facebook Paid,22971.42,67005,757,False
+2026-03-31,Meta,IG Prospecting Lawn,Instagram Paid,87133.64,251368,2677,False
+2026-03-31,Meta,IG Retargeting,Instagram Paid,32549.04,112856,1293,False
+2026-04-01,Meta,FB Catalog Sales,Facebook Paid,22508.12,64933,698,False
+2026-04-01,Meta,IG Prospecting Lawn,Instagram Paid,75975.65,199241,2343,False
+2026-04-01,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-02,Meta,FB Catalog Sales,Facebook Paid,22233.45,78140,806,False
+2026-04-02,Meta,IG Prospecting Lawn,Instagram Paid,68182.6,186125,2087,False
+2026-04-02,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-03,Meta,FB Catalog Sales,Facebook Paid,22629.34,73303,751,False
+2026-04-03,Meta,IG Prospecting Lawn,Instagram Paid,78254.94,225836,2417,False
+2026-04-03,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-04,Meta,FB Catalog Sales,Facebook Paid,20243.36,70484,722,False
+2026-04-04,Meta,IG Prospecting Lawn,Instagram Paid,80588.64,253557,2743,False
+2026-04-04,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-05,Meta,FB Catalog Sales,Facebook Paid,20839.75,64643,729,False
+2026-04-05,Meta,IG Prospecting Lawn,Instagram Paid,76953.83,257560,2675,False
+2026-04-05,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-06,Meta,FB Catalog Sales,Facebook Paid,21897.36,63100,725,False
+2026-04-06,Meta,IG Prospecting Lawn,Instagram Paid,69459.64,172926,2064,False
+2026-04-06,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-07,Meta,FB Catalog Sales,Facebook Paid,19156.42,62002,652,False
+2026-04-07,Meta,IG Prospecting Lawn,Instagram Paid,72588.12,206032,2246,False
+2026-04-07,Meta,IG Retargeting,Instagram Paid,0.0,0,0,True
+2026-04-08,Meta,FB Catalog Sales,Facebook Paid,19388.18,57181,676,False
+2026-04-08,Meta,IG Prospecting Lawn,Instagram Paid,71681.86,212226,2387,False
+2026-04-08,Meta,IG Retargeting,Instagram Paid,20765.49,88131,918,False
+2026-04-09,Meta,FB Catalog Sales,Facebook Paid,20001.53,58263,638,False
+2026-04-09,Meta,IG Prospecting Lawn,Instagram Paid,67979.46,213955,2295,False
+2026-04-09,Meta,IG Retargeting,Instagram Paid,25015.48,103335,1059,False
+2026-04-10,Meta,FB Catalog Sales,Facebook Paid,20968.08,63048,694,False
+2026-04-10,Meta,IG Prospecting Lawn,Instagram Paid,77233.81,214015,2516,False
+2026-04-10,Meta,IG Retargeting,Instagram Paid,23913.85,87101,1051,False
+2026-04-11,Meta,FB Catalog Sales,Facebook Paid,19787.98,56134,663,False
+2026-04-11,Meta,IG Prospecting Lawn,Instagram Paid,80243.93,239656,2564,False
+2026-04-11,Meta,IG Retargeting,Instagram Paid,26176.39,99260,1051,False
+2026-04-12,Meta,FB Catalog Sales,Facebook Paid,20068.29,70276,725,False
+2026-04-12,Meta,IG Prospecting Lawn,Instagram Paid,71166.83,227522,2463,False
+2026-04-12,Meta,IG Retargeting,Instagram Paid,24175.78,81603,954,False
+2026-04-13,Meta,FB Catalog Sales,Facebook Paid,20285.83,72654,750,False
+2026-04-13,Meta,IG Prospecting Lawn,Instagram Paid,70672.48,219024,2345,False
+2026-04-13,Meta,IG Retargeting,Instagram Paid,26386.95,101579,1220,False
+2026-04-14,Meta,FB Catalog Sales,Facebook Paid,20689.48,69334,727,False
+2026-04-14,Meta,IG Prospecting Lawn,Instagram Paid,68293.35,207938,2158,False
+2026-04-14,Meta,IG Retargeting,Instagram Paid,24772.02,108147,1154,False
+2026-04-15,Meta,FB Catalog Sales,Facebook Paid,19730.65,67450,773,False
+2026-04-15,Meta,IG Prospecting Lawn,Instagram Paid,76425.47,244395,2580,False
+2026-04-15,Meta,IG Retargeting,Instagram Paid,25374.27,103129,1062,False
+2026-04-16,Meta,FB Catalog Sales,Facebook Paid,19539.08,60340,692,False
+2026-04-16,Meta,IG Prospecting Lawn,Instagram Paid,64252.5,193589,2210,False
+2026-04-16,Meta,IG Retargeting,Instagram Paid,26170.07,94487,1047,False
+2026-04-17,Meta,FB Catalog Sales,Facebook Paid,19157.15,64042,670,False
+2026-04-17,Meta,IG Prospecting Lawn,Instagram Paid,65636.66,192945,2146,False
+2026-04-17,Meta,IG Retargeting,Instagram Paid,26439.75,91214,1082,False
+2026-04-18,Meta,FB Catalog Sales,Facebook Paid,19000.53,64615,717,False
+2026-04-18,Meta,IG Prospecting Lawn,Instagram Paid,72016.37,205848,2565,False
+2026-04-18,Meta,IG Retargeting,Instagram Paid,27371.05,104651,1178,False
+2026-04-19,Meta,FB Catalog Sales,Facebook Paid,22411.51,70316,766,False
+2026-04-19,Meta,IG Prospecting Lawn,Instagram Paid,67884.07,214016,2228,False
+2026-04-19,Meta,IG Retargeting,Instagram Paid,27868.95,109803,1227,False
+2026-04-20,Meta,FB Catalog Sales,Facebook Paid,20694.53,69552,737,False
+2026-04-20,Meta,IG Prospecting Lawn,Instagram Paid,67157.45,227059,2180,False
+2026-04-20,Meta,IG Retargeting,Instagram Paid,22336.3,80020,915,False
+2026-04-21,Meta,FB Catalog Sales,Facebook Paid,21302.47,79509,834,False
+2026-04-21,Meta,IG Prospecting Lawn,Instagram Paid,74530.61,230466,2645,False
+2026-04-21,Meta,IG Retargeting,Instagram Paid,25220.15,96897,1051,False
+2026-04-22,Meta,FB Catalog Sales,Facebook Paid,19392.67,60768,651,False
+2026-04-22,Meta,IG Prospecting Lawn,Instagram Paid,63735.09,191398,2118,False
+2026-04-22,Meta,IG Retargeting,Instagram Paid,26755.12,98635,1124,False
+2026-04-23,Meta,FB Catalog Sales,Facebook Paid,19164.92,61460,676,False
+2026-04-23,Meta,IG Prospecting Lawn,Instagram Paid,70541.57,180407,2100,False
+2026-04-23,Meta,IG Retargeting,Instagram Paid,24846.49,91411,949,False
+2026-04-24,Meta,FB Catalog Sales,Facebook Paid,18854.65,61659,697,False
+2026-04-24,Meta,IG Prospecting Lawn,Instagram Paid,71531.52,242989,2547,False
+2026-04-24,Meta,IG Retargeting,Instagram Paid,26466.87,100748,1124,False
+2026-04-25,Meta,FB Catalog Sales,Facebook Paid,21230.27,77497,762,False
+2026-04-25,Meta,IG Prospecting Lawn,Instagram Paid,76319.9,215015,2567,False
+2026-04-25,Meta,IG Retargeting,Instagram Paid,23752.78,85061,998,False
+2026-04-26,Meta,FB Catalog Sales,Facebook Paid,19998.11,74213,791,False
+2026-04-26,Meta,IG Prospecting Lawn,Instagram Paid,73551.81,195376,2199,False
+2026-04-26,Meta,IG Retargeting,Instagram Paid,26304.22,92327,1024,False
+2026-04-27,Meta,FB Catalog Sales,Facebook Paid,20117.68,66642,753,False
+2026-04-27,Meta,IG Prospecting Lawn,Instagram Paid,64380.57,172409,2039,False
+2026-04-27,Meta,IG Retargeting,Instagram Paid,24006.61,87582,912,False
+2026-04-28,Meta,FB Catalog Sales,Facebook Paid,20120.72,61426,659,False
+2026-04-28,Meta,IG Prospecting Lawn,Instagram Paid,69869.28,185808,2194,False
+2026-04-28,Meta,IG Retargeting,Instagram Paid,25458.49,99551,1089,False
+2026-04-29,Meta,FB Catalog Sales,Facebook Paid,21379.25,70041,692,False
+2026-04-29,Meta,IG Prospecting Lawn,Instagram Paid,75969.81,228608,2595,False
+2026-04-29,Meta,IG Retargeting,Instagram Paid,24738.29,100221,1045,False
+2026-04-30,Meta,FB Catalog Sales,Facebook Paid,20045.55,59684,702,False
+2026-04-30,Meta,IG Prospecting Lawn,Instagram Paid,67561.19,190735,2234,False
+2026-04-30,Meta,IG Retargeting,Instagram Paid,27055.75,120579,1163,False
+2026-05-01,Meta,FB Catalog Sales,Facebook Paid,22956.24,62754,750,False
+2026-05-01,Meta,IG Prospecting Lawn,Instagram Paid,81467.93,230275,2521,False
+2026-05-01,Meta,IG Retargeting,Instagram Paid,22838.52,90838,966,False
+2026-05-02,Meta,FB Catalog Sales,Facebook Paid,21352.94,64458,720,False
+2026-05-02,Meta,IG Prospecting Lawn,Instagram Paid,66588.63,194849,2179,False
+2026-05-02,Meta,IG Retargeting,Instagram Paid,26517.22,97607,1098,False
+2026-05-03,Meta,FB Catalog Sales,Facebook Paid,20818.22,66128,695,False
+2026-05-03,Meta,IG Prospecting Lawn,Instagram Paid,79261.68,231718,2828,False
+2026-05-03,Meta,IG Retargeting,Instagram Paid,27204.61,100392,1095,False
+2026-05-04,Meta,FB Catalog Sales,Facebook Paid,20924.24,63857,744,False
+2026-05-04,Meta,IG Prospecting Lawn,Instagram Paid,66392.8,202821,2139,False
+2026-05-04,Meta,IG Retargeting,Instagram Paid,27374.22,107136,1192,False
+2026-05-05,Meta,FB Catalog Sales,Facebook Paid,17591.43,53727,626,False
+2026-05-05,Meta,IG Prospecting Lawn,Instagram Paid,66355.53,207022,2276,False
+2026-05-05,Meta,IG Retargeting,Instagram Paid,26373.45,100754,1186,False
+2026-05-06,Meta,FB Catalog Sales,Facebook Paid,20854.05,76501,786,False
+2026-05-06,Meta,IG Prospecting Lawn,Instagram Paid,72228.67,224364,2489,False
+2026-05-06,Meta,IG Retargeting,Instagram Paid,26651.64,91915,1087,False
+2026-05-07,Meta,FB Catalog Sales,Facebook Paid,17893.02,60965,615,False
+2026-05-07,Meta,IG Prospecting Lawn,Instagram Paid,71336.64,200743,2272,False
+2026-05-07,Meta,IG Retargeting,Instagram Paid,24193.48,92009,1069,False
+2026-05-08,Meta,FB Catalog Sales,Facebook Paid,22165.02,69107,806,False
+2026-05-08,Meta,IG Prospecting Lawn,Instagram Paid,64280.18,178002,2068,False
+2026-05-08,Meta,IG Retargeting,Instagram Paid,26414.43,109063,1168,False
+2026-05-09,Meta,FB Catalog Sales,Facebook Paid,19492.55,62090,678,False
+2026-05-09,Meta,IG Prospecting Lawn,Instagram Paid,68598.71,220003,2297,False
+2026-05-09,Meta,IG Retargeting,Instagram Paid,27137.4,104126,1111,False
+2026-05-10,Meta,FB Catalog Sales,Facebook Paid,19664.01,53413,650,False
+2026-05-10,Meta,IG Prospecting Lawn,Instagram Paid,78918.27,266441,3024,False
+2026-05-10,Meta,IG Retargeting,Instagram Paid,27924.73,97049,1152,False
+2026-05-11,Meta,FB Catalog Sales,Facebook Paid,22359.98,67817,792,False
+2026-05-11,Meta,IG Prospecting Lawn,Instagram Paid,74525.73,239699,2691,False
+2026-05-11,Meta,IG Retargeting,Instagram Paid,24175.44,79346,936,False
+2026-05-12,Meta,FB Catalog Sales,Facebook Paid,20598.34,59392,717,False
+2026-05-12,Meta,IG Prospecting Lawn,Instagram Paid,70214.2,222050,2538,False
+2026-05-12,Meta,IG Retargeting,Instagram Paid,24261.36,104304,1043,False
+2026-05-13,Meta,FB Catalog Sales,Facebook Paid,21289.74,66793,738,False
+2026-05-13,Meta,IG Prospecting Lawn,Instagram Paid,69860.6,199754,2270,False
+2026-05-13,Meta,IG Retargeting,Instagram Paid,25439.2,92299,1054,False
+2026-05-14,Meta,FB Catalog Sales,Facebook Paid,21085.62,69016,758,False
+2026-05-14,Meta,IG Prospecting Lawn,Instagram Paid,67176.87,173660,2110,False
+2026-05-14,Meta,IG Retargeting,Instagram Paid,26430.05,93037,999,False
+2026-05-15,Meta,FB Catalog Sales,Facebook Paid,22443.55,68141,753,False
+2026-05-15,Meta,IG Prospecting Lawn,Instagram Paid,70483.59,205266,2198,False
+2026-05-15,Meta,IG Retargeting,Instagram Paid,27790.73,96147,1053,False
+2026-05-16,Meta,FB Catalog Sales,Facebook Paid,20494.26,59816,637,False
+2026-05-16,Meta,IG Prospecting Lawn,Instagram Paid,71076.76,192452,2127,False
+2026-05-16,Meta,IG Retargeting,Instagram Paid,25873.33,90471,965,False
+2026-05-17,Meta,FB Catalog Sales,Facebook Paid,20452.83,52906,669,False
+2026-05-17,Meta,IG Prospecting Lawn,Instagram Paid,80764.14,221351,2535,False
+2026-05-17,Meta,IG Retargeting,Instagram Paid,28261.04,94435,1113,False
+2026-05-18,Meta,FB Catalog Sales,Facebook Paid,22960.25,75711,760,False
+2026-05-18,Meta,IG Prospecting Lawn,Instagram Paid,76665.26,209672,2361,False
+2026-05-18,Meta,IG Retargeting,Instagram Paid,28820.92,111620,1210,False
+2026-05-19,Meta,FB Catalog Sales,Facebook Paid,22733.43,65565,793,False
+2026-05-19,Meta,IG Prospecting Lawn,Instagram Paid,71697.54,187155,2193,False
+2026-05-19,Meta,IG Retargeting,Instagram Paid,29365.41,94426,1020,False
+2026-05-20,Meta,FB Catalog Sales,Facebook Paid,21690.02,64716,790,False
+2026-05-20,Meta,IG Prospecting Lawn,Instagram Paid,76069.15,231277,2427,False
+2026-05-20,Meta,IG Retargeting,Instagram Paid,27627.09,95779,1064,False
+2026-05-21,Meta,FB Catalog Sales,Facebook Paid,23321.88,70226,791,False
+2026-05-21,Meta,IG Prospecting Lawn,Instagram Paid,73708.07,211006,2277,False
+2026-05-21,Meta,IG Retargeting,Instagram Paid,25925.64,96798,1013,False
+2026-05-22,Meta,FB Catalog Sales,Facebook Paid,23734.57,74953,855,False
+2026-05-22,Meta,IG Prospecting Lawn,Instagram Paid,82275.46,230812,2433,False
+2026-05-22,Meta,IG Retargeting,Instagram Paid,27807.85,114963,1174,False
+2026-05-23,Meta,FB Catalog Sales,Facebook Paid,23043.95,69096,756,False
+2026-05-23,Meta,IG Prospecting Lawn,Instagram Paid,82967.11,232819,2499,False
+2026-05-23,Meta,IG Retargeting,Instagram Paid,30859.77,109245,1173,False
+2026-05-24,Meta,FB Catalog Sales,Facebook Paid,23512.05,61809,693,False
+2026-05-24,Meta,IG Prospecting Lawn,Instagram Paid,81673.6,250933,2486,False
+2026-05-24,Meta,IG Retargeting,Instagram Paid,28300.04,101894,1064,False
+2026-05-25,Meta,FB Catalog Sales,Facebook Paid,21354.74,72040,757,False
+2026-05-25,Meta,IG Prospecting Lawn,Instagram Paid,83882.25,237533,2657,False
+2026-05-25,Meta,IG Retargeting,Instagram Paid,32372.65,109636,1251,False
+2026-05-26,Meta,FB Catalog Sales,Facebook Paid,21451.68,73876,763,False
+2026-05-26,Meta,IG Prospecting Lawn,Instagram Paid,78549.28,222918,2412,False
+2026-05-26,Meta,IG Retargeting,Instagram Paid,26336.41,88140,1007,False
+2026-05-27,Meta,FB Catalog Sales,Facebook Paid,22033.09,68234,732,False
+2026-05-27,Meta,IG Prospecting Lawn,Instagram Paid,74035.14,211242,2456,False
+2026-05-27,Meta,IG Retargeting,Instagram Paid,26962.55,105372,1140,False
+2026-05-28,Meta,FB Catalog Sales,Facebook Paid,23513.07,71512,828,False
+2026-05-28,Meta,IG Prospecting Lawn,Instagram Paid,70624.75,199866,2212,False
+2026-05-28,Meta,IG Retargeting,Instagram Paid,27372.76,90975,974,False
+2026-05-29,Meta,FB Catalog Sales,Facebook Paid,22866.24,71717,772,False
+2026-05-29,Meta,IG Prospecting Lawn,Instagram Paid,77494.64,221028,2453,False
+2026-05-29,Meta,IG Retargeting,Instagram Paid,29255.19,104733,1093,False
+2026-05-30,Meta,FB Catalog Sales,Facebook Paid,23122.44,72857,798,False
+2026-05-30,Meta,IG Prospecting Lawn,Instagram Paid,76297.19,215030,2364,False
+2026-05-30,Meta,IG Retargeting,Instagram Paid,28574.07,96275,1144,False
+2026-05-31,Meta,FB Catalog Sales,Facebook Paid,21297.44,64525,713,False
+2026-05-31,Meta,IG Prospecting Lawn,Instagram Paid,80845.05,211845,2463,False
+2026-05-31,Meta,IG Retargeting,Instagram Paid,26207.77,82115,947,False
+2026-06-01,Meta,FB Catalog Sales,Facebook Paid,20218.27,65502,697,False
+2026-06-01,Meta,IG Prospecting Lawn,Instagram Paid,77685.81,215321,2572,False
+2026-06-01,Meta,IG Retargeting,Instagram Paid,25744.91,99574,1035,False
+2026-06-02,Meta,FB Catalog Sales,Facebook Paid,22367.85,67361,749,False
+2026-06-02,Meta,IG Prospecting Lawn,Instagram Paid,77218.11,246740,2825,False
+2026-06-02,Meta,IG Retargeting,Instagram Paid,26916.83,101922,1095,False
+2026-06-03,Meta,FB Catalog Sales,Facebook Paid,22751.63,75594,788,False
+2026-06-03,Meta,IG Prospecting Lawn,Instagram Paid,74700.44,243044,2856,False
+2026-06-03,Meta,IG Retargeting,Instagram Paid,29473.64,100397,1226,False
+2026-06-04,Meta,FB Catalog Sales,Facebook Paid,21532.09,58974,674,False
+2026-06-04,Meta,IG Prospecting Lawn,Instagram Paid,64619.43,200459,2086,False
+2026-06-04,Meta,IG Retargeting,Instagram Paid,27335.73,110827,1152,False
+2026-06-05,Meta,FB Catalog Sales,Facebook Paid,22088.58,73625,758,False
+2026-06-05,Meta,IG Prospecting Lawn,Instagram Paid,75290.12,249963,2507,False
+2026-06-05,Meta,IG Retargeting,Instagram Paid,26327.45,92465,1004,False
+2026-06-06,Meta,FB Catalog Sales,Facebook Paid,21601.51,82659,847,False
+2026-06-06,Meta,IG Prospecting Lawn,Instagram Paid,72142.13,222240,2300,False
+2026-06-06,Meta,IG Retargeting,Instagram Paid,27981.74,91125,1138,False
+2026-06-07,Meta,FB Catalog Sales,Facebook Paid,22735.02,65418,802,False
+2026-06-07,Meta,IG Prospecting Lawn,Instagram Paid,70929.54,238333,2303,False
+2026-06-07,Meta,IG Retargeting,Instagram Paid,27408.74,100524,1061,False
+2026-06-08,Meta,FB Catalog Sales,Facebook Paid,17461.27,56999,617,False
+2026-06-08,Meta,IG Prospecting Lawn,Instagram Paid,73505.52,221869,2367,False
+2026-06-08,Meta,IG Retargeting,Instagram Paid,25066.14,88173,1031,False
+2026-06-09,Meta,FB Catalog Sales,Facebook Paid,18739.69,61101,676,False
+2026-06-09,Meta,IG Prospecting Lawn,Instagram Paid,80895.1,240569,2506,False
+2026-06-09,Meta,IG Retargeting,Instagram Paid,24497.39,100731,1066,False
+2026-06-10,Meta,FB Catalog Sales,Facebook Paid,19303.37,70273,748,False
+2026-06-10,Meta,IG Prospecting Lawn,Instagram Paid,69781.43,222551,2355,False
+2026-06-10,Meta,IG Retargeting,Instagram Paid,22748.16,91291,971,False
+2026-06-11,Meta,FB Catalog Sales,Facebook Paid,19490.34,61120,663,False
+2026-06-11,Meta,IG Prospecting Lawn,Instagram Paid,66359.9,208560,2346,False
+2026-06-11,Meta,IG Retargeting,Instagram Paid,24757.6,99668,1065,False
+2026-06-12,Meta,FB Catalog Sales,Facebook Paid,22426.31,71837,816,False
+2026-06-12,Meta,IG Prospecting Lawn,Instagram Paid,70250.35,236057,2407,False
+2026-06-12,Meta,IG Retargeting,Instagram Paid,23274.21,98449,1026,False
+2026-06-13,Meta,FB Catalog Sales,Facebook Paid,18837.46,54184,628,False
+2026-06-13,Meta,IG Prospecting Lawn,Instagram Paid,72997.4,227198,2261,False
+2026-06-13,Meta,IG Retargeting,Instagram Paid,25016.67,101571,1024,False
+2026-06-14,Meta,FB Catalog Sales,Facebook Paid,23964.16,76035,856,False
+2026-06-14,Meta,IG Prospecting Lawn,Instagram Paid,71977.5,219550,2348,False
+2026-06-14,Meta,IG Retargeting,Instagram Paid,24397.56,91037,962,False
+2026-06-15,Meta,FB Catalog Sales,Facebook Paid,18491.69,63685,706,False
+2026-06-15,Meta,IG Prospecting Lawn,Instagram Paid,68286.76,216162,2265,False
+2026-06-15,Meta,IG Retargeting,Instagram Paid,24096.99,90827,1105,False
+2026-06-16,Meta,FB Catalog Sales,Facebook Paid,20045.57,73129,796,False
+2026-06-16,Meta,IG Prospecting Lawn,Instagram Paid,70074.02,212566,2390,False
+2026-06-16,Meta,IG Retargeting,Instagram Paid,25493.9,89560,1032,False
+2026-06-17,Meta,FB Catalog Sales,Facebook Paid,20979.4,73247,776,False
+2026-06-17,Meta,IG Prospecting Lawn,Instagram Paid,69582.13,213135,2332,False
+2026-06-17,Meta,IG Retargeting,Instagram Paid,26273.21,93080,1024,False
+2026-06-18,Meta,FB Catalog Sales,Facebook Paid,21103.85,64777,700,False
+2026-06-18,Meta,IG Prospecting Lawn,Instagram Paid,75175.81,224394,2438,False
+2026-06-18,Meta,IG Retargeting,Instagram Paid,26513.68,103966,1078,False
+2026-06-19,Meta,FB Catalog Sales,Facebook Paid,20452.7,59178,658,False
+2026-06-19,Meta,IG Prospecting Lawn,Instagram Paid,73059.46,224123,2464,False
+2026-06-19,Meta,IG Retargeting,Instagram Paid,28131.94,93105,1120,False
+2026-06-20,Meta,FB Catalog Sales,Facebook Paid,22020.1,67414,807,False
+2026-06-20,Meta,IG Prospecting Lawn,Instagram Paid,70162.23,202807,2172,False
+2026-06-20,Meta,IG Retargeting,Instagram Paid,26280.42,96151,1067,False
+2026-06-21,Meta,FB Catalog Sales,Facebook Paid,18632.6,58432,657,False
+2026-06-21,Meta,IG Prospecting Lawn,Instagram Paid,72322.02,217195,2427,False
+2026-06-21,Meta,IG Retargeting,Instagram Paid,29040.18,121228,1301,False
+2026-06-22,Meta,FB Catalog Sales,Facebook Paid,18870.18,61968,667,False
+2026-06-22,Meta,IG Prospecting Lawn,Instagram Paid,76258.64,227522,2497,False
+2026-06-22,Meta,IG Retargeting,Instagram Paid,26992.28,99615,1037,False
+2026-06-23,Meta,FB Catalog Sales,Facebook Paid,18810.69,57928,640,False
+2026-06-23,Meta,IG Prospecting Lawn,Instagram Paid,69692.53,198730,2279,False
+2026-06-23,Meta,IG Retargeting,Instagram Paid,23554.35,89569,922,False
+2026-06-24,Meta,FB Catalog Sales,Facebook Paid,19012.76,58924,639,False
+2026-06-24,Meta,IG Prospecting Lawn,Instagram Paid,72621.6,254320,2525,False
+2026-06-24,Meta,IG Retargeting,Instagram Paid,25704.75,86441,1034,False
+2026-06-25,Meta,FB Catalog Sales,Facebook Paid,17998.36,54399,617,False
+2026-06-25,Meta,IG Prospecting Lawn,Instagram Paid,74951.62,225925,2615,False
+2026-06-25,Meta,IG Retargeting,Instagram Paid,24705.26,83841,988,False
+2026-06-26,Meta,FB Catalog Sales,Facebook Paid,20527.14,65764,674,False
+2026-06-26,Meta,IG Prospecting Lawn,Instagram Paid,79731.58,237334,2703,False
+2026-06-26,Meta,IG Retargeting,Instagram Paid,28289.06,101217,1145,False
+2026-06-27,Meta,FB Catalog Sales,Facebook Paid,21451.8,65309,755,False
+2026-06-27,Meta,IG Prospecting Lawn,Instagram Paid,77481.28,213875,2392,False
+2026-06-27,Meta,IG Retargeting,Instagram Paid,25567.52,89308,1012,False
+2026-06-28,Meta,FB Catalog Sales,Facebook Paid,20639.96,60785,702,False
+2026-06-28,Meta,IG Prospecting Lawn,Instagram Paid,85620.67,239524,2911,False
+2026-06-28,Meta,IG Retargeting,Instagram Paid,28804.21,109795,1209,False
+2026-06-29,Meta,FB Catalog Sales,Facebook Paid,21454.15,62513,704,False
+2026-06-29,Meta,IG Prospecting Lawn,Instagram Paid,70272.0,204379,2294,False
+2026-06-29,Meta,IG Retargeting,Instagram Paid,25330.72,91445,1040,False
+2026-06-30,Meta,FB Catalog Sales,Facebook Paid,20774.48,71945,801,False
+2026-06-30,Meta,IG Prospecting Lawn,Instagram Paid,74063.99,205965,2291,False
+2026-06-30,Meta,IG Retargeting,Instagram Paid,27288.26,97621,1160,False

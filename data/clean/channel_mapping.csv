@@ -1,0 +1,26 @@
+raw_label,channel,is_paid
+(direct) / (none),Direct,False
+brand_search,Google Search Paid,True
+facebook,Facebook Paid,True
+facebook / paid_social,Facebook Paid,True
+fb,Facebook Paid,True
+fb / paid_social,Facebook Paid,True
+fb | catalog | sales,Facebook Paid,True
+fb_catalog_sales,Facebook Paid,True
+generic_search_lawn,Google Search Paid,True
+google,Google Search Paid,True
+google / cpc,Google Search Paid,True
+google / organic,Google Organic,False
+ig,Instagram Paid,True
+ig / paid_social,Instagram Paid,True
+ig | prospecting | lawn 2026,Instagram Paid,True
+ig | retargeting | all,Instagram Paid,True
+ig_prospecting_lawn,Instagram Paid,True
+ig_retargeting,Instagram Paid,True
+ig_story,Instagram Paid,True
+instagram,Instagram Paid,True
+instagram / paid_social,Instagram Paid,True
+l.instagram.com / referral,Instagram Organic,False
+m.facebook.com / referral,Facebook Organic,False
+whatsapp,WhatsApp,False
+whatsapp / referral,WhatsApp,False
